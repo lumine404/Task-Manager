@@ -3,6 +3,27 @@ import TaskForm from './components/TaskForm'
 import './App.css'
 
 function App() {
+  const [tasks, setTasks] = useState([]);
+  function addTask(title){
+    const newTask = {
+    id: crypto.randomUUID(),
+    title: title,
+    completed: false
+  };
+    setTasks(prevTasks => [...prevTasks, newTask]);
+  }
+
+  function editTask(id, newTitle){
+    setTasks(prevTasks => prevTasks.map(task => task.id === id ? {...task, title: newTitle}: task));
+  }
+
+  function deleteTask(id){
+    setTasks(prevTasks => prevTasks.filter(task => task.id !== id));
+  }
+
+  function toggleTask(id){
+    setTasks(prevTasks => prevTasks.map(task => task.id === id ? {...task, completed: !task.completed}: task));
+  }
 
   return (
     <>
