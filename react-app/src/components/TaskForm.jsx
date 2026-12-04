@@ -1,4 +1,4 @@
-export default function TaskForm(){
+export default function TaskForm({onAddTask}){
     return (
         <>
         <h1 className="task-form">Task Manager</h1>

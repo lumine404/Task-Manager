@@ -27,7 +27,7 @@ function App() {
 
   return (
     <>
-      <TaskForm />
+      <TaskForm onAddTask={addTask}/>
     </>
   )
 }
