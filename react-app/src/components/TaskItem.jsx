@@ -1,7 +1,13 @@
-export default function TaskItem(){
+export default function TaskItem({task}){
     return (
         <>
-            <li className="task-item"></li>
+            <input 
+            type="checkbox"
+            checked={task.completed}
+            readOnly
+            />
+            <li className="task-item">{task.title}</li>
+            <button>x</button>
         </>
     )
 }
