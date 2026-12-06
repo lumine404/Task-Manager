@@ -2,7 +2,7 @@
 
 A simple task management web app built with **React**. Create, edit, delete, and organize your tasks through a clean and intuitive interface.
 
-🔗 
+🔗 **[Live Demo](https://lumine404.github.io/Task-Manager/)**
 
 ## Features
 
