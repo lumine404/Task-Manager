@@ -13,16 +13,24 @@ body {
     margin: 0;
     background-color: var(--bg-color);
     font-family: 'Montserrat', sans-serif;
+    display: flex;
+    justify-content: center;
 }
 
 .app {
     background-color: var(--secondary-color);
     color: var(--accent-color);
+
     display: flex;
     flex-direction: column;
-    margin: 20px;
-    padding: 20px;
+
+    width: calc(100% - 40px);
+    max-width: 750px;
+
+    margin: 40px auto;
+    padding: 30px;
     border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(75, 66, 68, 0.12);
 }
 
 .task-form {
@@ -31,9 +39,9 @@ body {
     gap: 15px;
 }
 
-.task-title {
-    font-size: 24px;
-    margin-bottom: 10px;
+.task-heading {
+    font-size: 30px;
+    margin-bottom: 20px;
 }
 
 .input-field{
@@ -63,4 +71,73 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
+}
+.add-button:hover {
+    background-color: var(--primary-color);
+}
+
+.task-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 25px;
+}
+
+.task-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    background-color: #FFFFE9;
+    border: 1px solid rgba(128, 143, 94, 0.25);
+    border-radius: 12px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.task-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(75, 66, 68, 0.08);
+}
+
+.task-checkbox {
+    margin:0 10px 0 0;
+    width: 17px;
+    height: 17px;
+    accent-color: var(--primary-color);
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.task-title {
+    flex: 1;
+    color:#4B4244;
+    font-size: 16px;
+    word-break: break-word;
+    overflow-wrap: anywhere;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: #A5A58D;
+    opacity: 0.75;
+}
+
+.edit-button, .delete-button {
+    margin-left: 10px;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.edit-button {
+    background-color: var(--primary-color);
+}
+
+.delete-button {
+    background-color: var(--accent-color);
+}
+.edit-button:hover,
+.delete-button:hover {
+    background-color: #4B4244;
 }
