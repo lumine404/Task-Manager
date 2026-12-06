@@ -39,6 +39,7 @@ function App() {
 
   return (
     <>
+    <main className="app">
       <TaskForm onAddTask={addTask}/>
       <TaskList 
         tasks={tasks}
@@ -46,6 +47,7 @@ function App() {
         onDeleteTask={deleteTask}
         onEditTask={editTask}
       />
+      </main>
     </>
   )
 }

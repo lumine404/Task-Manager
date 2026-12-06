@@ -13,8 +13,8 @@ export default function TaskForm({onAddTask}){
     }
     return (
         <>
-        <h1 className="task-form">Task Manager</h1>
-        <form onSubmit={handleSubmit}>
+        <h1 className="task-title">Task Manager</h1>
+        <form className="task-form" onSubmit={handleSubmit}>
             <input 
             type="text" 
             value={inputValue}
